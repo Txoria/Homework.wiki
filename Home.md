@@ -8,6 +8,8 @@
 <header>
 <h1>The Header</h1>
 </header>
+***
+
 <nav>
 <p>Nav Item</p>
 <p>Nav Item</p>
@@ -31,3 +33,15 @@
 </footer>
 </body>
 </html>
+body{
+background-color:rgb(169, 169, 169)
+}
+h1, nav p {
+color: white; text-align: center;
+}
+h2{color: white; text-align: left;
+}
+p{color:black; text-align:left; font-size:18px;
+}
+footer{text-align:center; font-size:20px;
+}
